@@ -42,3 +42,4 @@ Use the pages in the sidebar to learn about individual parts of DESK:
 - **Configuration** — Application configuration and settings.
 - **Building from Source** — Building and packaging DESK.
 - **Contributing** — Guidelines for working on the project.
+- **Filesystem Discovery & Search** - How DESK searches files
